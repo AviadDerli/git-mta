@@ -1,3 +1,4 @@
-num = 1126
+num = 88
+num2=11
 
-print(num)
+print(num*num2)
