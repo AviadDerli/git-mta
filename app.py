@@ -1,4 +1,8 @@
-num = 88
-num2=11
+num = 2873
+num2=12
 
 print(num*num2)
+print(num+num2)
+print(num-num2)
+print(num/num2)
+
